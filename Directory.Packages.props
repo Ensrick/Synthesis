@@ -75,6 +75,7 @@
       <Version>1.4.4</Version>
     </PackageVersion>
     <PackageVersion Include="System.Linq.Async" Version="7.0.1" />
+    <PackageVersion Include="System.Security.Cryptography.Xml" Version="10.0.10" />
     <PackageVersion Include="System.Reactive">
       <Version>6.1.0</Version>
     </PackageVersion>
